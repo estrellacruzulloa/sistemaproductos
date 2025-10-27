@@ -1,0 +1,75 @@
+# Archivos de sistema y de IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.env
+*.local
+*.backup
+*.swp
+*.swo
+*~
+
+# Archivos de bloqueo y logs de gestores de paquetes
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+composer.lock
+
+# Dependencias
+**/node_modules/
+**/vendor/
+
+# Builds y distribuciones
+**/dist/
+**/build/
+**/coverage/
+**/.next/
+**/.nuxt/
+
+# Archivos de entorno y configuración
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+
+# Laravel (backend)
+backend/public/storage
+backend/storage/*.key
+backend/storage/app/public
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+backend/.phpunit.result.cache
+backend/public/hot
+backend/public/build
+backend/public/mix-manifest.json
+
+# Ionic / React / Vue / Vite (frontend)
+frontend/node_modules
+frontend/www
+frontend/platforms
+frontend/plugins
+frontend/.angular
+frontend/.ionic
+frontend/.env
+frontend/.cache
+frontend/.output
+
+# Archivos grandes o comprimidos
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.iso
+*.exe
+*.msi
+
+# Otros
+.history/
