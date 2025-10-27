@@ -1,0 +1,14 @@
+# Laravel / Backend
+/Cruz_Ulloa_Backend/vendor
+/Cruz_Ulloa_Backend/.env
+/Cruz_Ulloa_Backend/public/storage
+/Cruz_Ulloa_Backend/storage/*.key
+
+# Ionic / Frontend
+/Fronted/node_modules
+/Fronted/www
+/Fronted/platforms
+/Fronted/plugins
+
+# Archivos generales
+*.log
